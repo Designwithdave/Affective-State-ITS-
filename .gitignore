@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.tempo/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.env
+.env.local
+.pyc
+__pycache__/
+backend/app/__pycache__/
+backend/scripts/__pycache__/
+backend/data/*.jsonl
+tempo/.tempo/
+tempo/node_modules/
+tempo/dist/
